@@ -1,0 +1,20 @@
+{
+  "signedContributors": [
+    {
+      "name": "elct9620",
+      "id": 887984,
+      "comment_id": 5088091082,
+      "created_at": "2026-07-27T06:38:09Z",
+      "repoId": 370031148,
+      "pullRequestNo": 235
+    },
+    {
+      "name": "superchild",
+      "id": 4496235,
+      "comment_id": 5088578806,
+      "created_at": "2026-07-27T07:36:34Z",
+      "repoId": 370031148,
+      "pullRequestNo": 235
+    }
+  ]
+}
