@@ -8,7 +8,7 @@ Single source of truth for the stunmesh Individual Contributor License Agreement
 
 ## Using the CLA check in a stunmesh repository
 
-1. Add a repository secret `PERSONAL_ACCESS_TOKEN` containing a token with write access to this repository (classic PAT with `repo` scope, or a fine-grained PAT with contents read/write on `stunmesh-cla`).
+1. Add a repository secret `STUNMESH_CLA_CHECK_TOKEN` containing a token with write access to this repository (classic PAT with `repo` scope, or a fine-grained PAT with contents read/write on `stunmesh-cla`).
 2. Add `.github/workflows/cla.yml`:
 
 ```yaml
@@ -32,5 +32,5 @@ jobs:
       - name: CLA check
         uses: tjjh89017/stunmesh-cla@main
         with:
-          personal-access-token: ${{ secrets.PERSONAL_ACCESS_TOKEN }}
+          personal-access-token: ${{ secrets.STUNMESH_CLA_CHECK_TOKEN }}
 ```
