@@ -15,6 +15,14 @@
       "created_at": "2026-07-27T07:36:34Z",
       "repoId": 370031148,
       "pullRequestNo": 235
+    },
+    {
+      "name": "tarasglek",
+      "id": 857083,
+      "comment_id": 6611262358,
+      "created_at": "2026-11-03T17:44:52Z",
+      "repoId": 370031148,
+      "pullRequestNo": 338
     }
   ]
 }
